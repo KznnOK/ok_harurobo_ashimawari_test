@@ -16,6 +16,8 @@ joy_node ─/joy─> teleop_node ─/cmd_vel─> omni_drive_node ─/wheel_cmd�
 
 以下のコマンドは、とくに書いていなければ `ros2_ws` ディレクトリで実行する。
 
+WSL2 で DS4 と USB2CAN を USB/IP 経由で使う場合は、[DualShock 4 / WSL2 起動手順](DualShock4_WSL2_ROS2_起動手順.md)を参照すること。WSL2 では `joy_linux_node` を使い、ノードを個別起動する。
+
 ## 1. 必要なパッケージのインストール（最初の1回）
 
 ROS 2 Humble 本体は入っている前提。
