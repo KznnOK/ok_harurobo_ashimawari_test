@@ -25,10 +25,10 @@ teleop_node:
 
 omni_drive_node:
   ros__parameters:
-    # 車輪の寸法は「仮」。ハード班から値をもらったら書き換える（仕様書 §9）
-    wheel_radius: 0.05   # 仮 [m] 車輪半径 r
-    wheel_base_L: 0.25   # 仮 [m] 機体中心〜車輪の距離 L
-    wheel_angles_deg: [45.0, -45.0, 135.0, -135.0]  # 仮 [deg] FL, FR, RL, RR（×配置）
+    # 車輪の寸法（CAD dodai sisaku 2gou kai.SLDASM 測定値）
+    wheel_radius: 0.0625 # [m] 車輪半径 r（直径 125mm）
+    wheel_base_L: 0.258  # [m] 機体中心〜車輪の距離 L（対向中心距離 516.32mm）
+    wheel_angles_deg: [45.0, -45.0, 135.0, -135.0]  # [deg] FL, FR, RL, RR（×配置）
     publish_rate: 50.0   # [Hz] /wheel_cmd を出す周期
 
 can_bridge_node:
